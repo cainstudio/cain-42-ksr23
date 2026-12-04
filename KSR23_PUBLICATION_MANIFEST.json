@@ -1,0 +1,102 @@
+{
+  "schema": "cain42.ksr23.publication-manifest.v1",
+  "study": "KSR-23-TRINITY-VERIFIED-SUPREME-RSI",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "published_at": "2026-12-02T12:54:46Z",
+  "bundle_name": "ksr23-trinity-verified-rsi-2026-12-02",
+  "omega_seal": "OMEGA-000001642",
+  "omega_verdict": "ALLOWED",
+  "merkle_root": "6e348f928af269fe42a27dbeb80317de06fd22bd3b20dce66f944dd6c4c52265",
+  "pdf_sha256": "a7d87f303e83bf8ad116c54bbaaa819a43805a3e38866a7e0880964fd4fad46c",
+  "hf_files_pushed": 15,
+  "hf_error": null,
+  "web_all_verified": true,
+  "hf_verified": true,
+  "endpoints": [
+    {
+      "url": "https://cainstudio.online/",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 143909
+    },
+    {
+      "url": "https://cainstudio.online/paper.html",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 89000
+    },
+    {
+      "url": "https://cainstudio.online/paper-ksr23.pdf",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 21332
+    },
+    {
+      "url": "https://cainstudio.online/ksr23.html",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 47450
+    },
+    {
+      "url": "https://cainstudio.online/ksr23-snapshot.json",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 6105
+    },
+    {
+      "url": "https://mcpgate.online/",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 250000
+    },
+    {
+      "url": "https://mcpgate.online/paper.html",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 84347
+    },
+    {
+      "url": "https://mcpgate.online/paper-ksr23.pdf",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 21332
+    },
+    {
+      "url": "https://mcpgate.online/ksr23.html",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 42797
+    },
+    {
+      "url": "https://clawx.click/",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 124762
+    },
+    {
+      "url": "https://clawx.click/paper.html",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 75292
+    },
+    {
+      "url": "https://clawx.click/ksr23.html",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 33742
+    },
+    {
+      "url": "https://clawx.click/evidence/ksr23-trinity-verified-rsi-2026-12-02/MERKLE_ROOT.txt",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 65
+    },
+    {
+      "url": "https://huggingface.co/spaces/vicentenoriega/CAIN-42",
+      "http_status": 200,
+      "verified": true,
+      "bytes": 32132
+    }
+  ]
+}
